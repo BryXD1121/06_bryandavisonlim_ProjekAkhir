@@ -1,0 +1,33 @@
+
+nav .nav-link {
+    color: rgba(255,255,255,0.6);
+    font-weight: 600;
+}
+
+nav .nav-link.active,
+nav .nav-link:hover {
+    color: white;
+    border-bottom: 2px solid cyan;
+}
+
+.card {
+    color: white;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card input, .card select {
+    background: rgba(255,255,255,0.1);
+    color: white;
+}
+
+.card input::placeholder {
+    color: #ccc;
+}
+td:first-child {
+    width: 160px;      /* adjust until labels align */
+    padding-right: 10px;
+    text-align: right; /* optional – makes labels look neater */
+}
+label {
+    display: inline-block;
+}
